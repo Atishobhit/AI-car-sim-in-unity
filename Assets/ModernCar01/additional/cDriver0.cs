@@ -88,7 +88,7 @@ public class cDriver0 : MonoBehaviour
 
 
 		//speed = GetComponent<Rigidbody>().velocity.magnitude; 
-		speed = m_rigidBody.velocity.magnitude; 
+		speed = m_rigidBody.linearVelocity.magnitude; 
 		speed = speed*3.6f;
 
 

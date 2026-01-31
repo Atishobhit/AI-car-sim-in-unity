@@ -276,7 +276,7 @@ public class cDriver1 : MonoBehaviour
 
     void FixedUpdate()
     {
-		speed = m_rigidBody.velocity.magnitude; 
+		speed = m_rigidBody.linearVelocity.magnitude; 
 		speed = speed*3.6f;
 
 		if(rLight0 && rLight1){
